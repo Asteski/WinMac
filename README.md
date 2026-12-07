@@ -12,6 +12,9 @@
   <span align="center">WinMac is a revolutionary customization project that brings together the best of both Windows and macOS, offering users unique and seamless Windows experience.</span>
 </p>
 <p align="center">
+  <span align="center"><b>WinMac 2.0 coming soon!</b></span>
+</p>
+<p align="center">
     <a href="https://github.com/Asteski/WinMac/wiki/Home">Documentation</a> |
     <a href="#Features">Features</a> |
     <a href="#Installation">Installation</a> |
